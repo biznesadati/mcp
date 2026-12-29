@@ -42,8 +42,11 @@ All tools are read-only.
 
 | Plan | Companies a day | Searches a day | Price |
 | --- | --- | --- | --- |
-| Free | 25 | 50 | €0 |
-| Business | 500 | 200 | €75 a month |
+| Free | 5 | 15 | €0 |
+| Pro | 150 | 200 | €7.99 a month |
+| Custom | by agreement | by agreement | [contact us](https://biznesadati.lv/cenas) |
+
+Pro also includes alerts about changes at 100 companies. [Compare plans](https://biznesadati.lv/cenas)
 
 ## Data
 
