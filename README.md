@@ -29,18 +29,30 @@ All tools are read-only.
 | Tool | What it does |
 | --- | --- |
 | `meklet_uznemumus` | Finds companies by name, registration number or VAT number |
-| `uznemuma_dati` | Returns one company's data: basic details, status, officers and owners, annual reports, taxes, procurement, courts, state aid |
+| `atlasit_uznemumus` | Filters all companies by figures: turnover, profit, employees and their growth, industry (NACE), city or county, taxes paid, tax debt, public contracts won, state aid, board changes, open vacancies, upcoming court hearings |
+| `uznemuma_dati` | Returns one company's data: basic details, status, officers and owners, annual reports, taxes, procurement, courts, state aid. On request also the history of changes and related companies |
+| `notikumi` | Latest changes across all companies: new registrations, board and owner changes, insolvency, liquidation, tax debt, contracts won, court decisions |
+| `tiesu_sedes` | Court hearings calendar by date, court, case type and party role |
+| `vakances` | Open job vacancies by title, place, category and salary |
+| `iepirkumu_ligumi` | Public procurement contracts by buyer, winner, CPV code and amount |
+| `ka_saistiti` | Shows how two companies are connected through people on their boards and among their owners |
 | `limiti` | Shows what is left of today's limits |
+
+One call to a list tool returns up to 50 rows and counts as one search. Lists across all companies contain no names of private persons.
 
 ## Try asking
 
 - Which had the higher profit last year, Rimi Latvia or Maxima Latvija?
 - Who is on the board of Latvenergo?
 - Does this company have tax debt or insolvency proceedings? 40003032949
+- Which companies had at least 50 employees last year and grew their staff by more than half?
+- Which construction companies in Liepāja have won more than a million euros in public contracts this year?
+- What changed among IT companies this week: new companies, board changes, insolvencies?
+- How are these two companies connected?
 
 ## Limits
 
-| Plan | Companies a day | Searches a day | Price |
+| Plan | Company cards a day | Searches and lists a day | Price |
 | --- | --- | --- | --- |
 | Free | 5 | 15 | €0 |
 | Pro | 150 | 200 | €7.99 a month |

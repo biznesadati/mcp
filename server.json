@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "lv.biznesadati/uznemumi",
   "title": "Biznesa Dati – Latvian companies",
-  "description": "Latvian company data: officers, owners, annual reports, taxes, insolvency, courts, procurement.",
-  "version": "1.0.0",
+  "description": "Latvian company data: owners, annual reports, taxes, courts, procurement; filter companies by figures.",
+  "version": "1.1.0",
   "websiteUrl": "https://biznesadati.lv/mcp?lang=en",
   "icons": [{ "src": "https://biznesadati.lv/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }],
   "remotes": [{ "type": "streamable-http", "url": "https://biznesadati.lv/mcp" }]
