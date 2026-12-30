@@ -30,11 +30,15 @@ All tools are read-only.
 | --- | --- |
 | `meklet_uznemumus` | Finds companies by name, registration number or VAT number |
 | `atlasit_uznemumus` | Filters all companies by figures: turnover, profit, employees and their growth, industry (NACE), city or county, taxes paid, tax debt, public contracts won, state aid, board changes, open vacancies, upcoming court hearings |
-| `uznemuma_dati` | Returns one company's data: basic details, status, officers and owners, annual reports, taxes, procurement, courts, state aid. On request also the history of changes and related companies |
+| `kopsavilkums` | Totals for the companies that match the same filters: number of companies, turnover, profit, employees, grouped by industry, municipality, legal form or year |
+| `uznemuma_dati` | Returns one company's data: basic details, status, health score, officers and owners, all available annual reports, taxes, procurement, courts, state aid. On request also the history of changes and related companies |
 | `notikumi` | Latest changes across all companies: new registrations, board and owner changes, insolvency, liquidation, tax debt, contracts won, court decisions |
 | `tiesu_sedes` | Court hearings calendar by date, court, case type and party role |
 | `vakances` | Open job vacancies by title, place, category and salary |
 | `iepirkumu_ligumi` | Public procurement contracts by buyer, winner, CPV code and amount |
+| `tiesu_nolemumi` | Court decisions in which a company is a party, for one company or across all companies |
+| `maksatnespeja` | Insolvency proceedings, legal protection proceedings and liquidations |
+| `valsts_atbalsts` | State aid and de minimis grants by recipient, granting authority, programme and amount |
 | `ka_saistiti` | Shows how two companies are connected through people on their boards and among their owners |
 | `limiti` | Shows what is left of today's limits |
 
@@ -49,6 +53,7 @@ One call to a list tool returns up to 50 rows and counts as one search. Lists ac
 - Which construction companies in Liepāja have won more than a million euros in public contracts this year?
 - What changed among IT companies this week: new companies, board changes, insolvencies?
 - How are these two companies connected?
+- What is the total turnover and headcount of the IT sector by year?
 
 ## Limits
 
