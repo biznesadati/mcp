@@ -29,8 +29,8 @@ All tools are read-only.
 | Tool | What it does |
 | --- | --- |
 | `meklet_uznemumus` | Finds companies by name, registration number or VAT number |
-| `atlasit_uznemumus` | Filters all companies by figures: turnover, profit, employees and their growth, industry (NACE), city or county, taxes paid, tax debt, public contracts won, state aid, board changes, open vacancies, upcoming court hearings |
-| `kopsavilkums` | Totals for the companies that match the same filters: number of companies, turnover, profit, employees, grouped by industry, municipality, legal form or year |
+| `atlasit_uznemumus` | Filters all companies by figures: turnover, profit, employees and their growth, industry (NACE), municipality, town, parish or postal code, taxes paid, tax debt, public contracts won, state aid, board changes, open vacancies, upcoming court hearings |
+| `kopsavilkums` | Totals for the companies that match the same filters: number of companies, turnover, profit, employees, grouped by industry, municipality, town or parish, postal code, legal form or year |
 | `uznemuma_dati` | Returns one company's data: basic details, status, health score, officers and owners, all available annual reports, taxes, procurement, courts, state aid. On request also the history of changes and related companies |
 | `notikumi` | Latest changes across all companies: new registrations, board and owner changes, insolvency, liquidation, tax debt, contracts won, court decisions |
 | `tiesu_sedes` | Court hearings calendar by date, court, case type and party role |
@@ -39,6 +39,7 @@ All tools are read-only.
 | `tiesu_nolemumi` | Court decisions in which a company is a party, for one company or across all companies |
 | `maksatnespeja` | Insolvency proceedings, legal protection proceedings and liquidations |
 | `valsts_atbalsts` | State aid and de minimis grants by recipient, granting authority, programme and amount |
+| `uznemumi_tuvuma` | Companies registered at one address or within a radius around an address, a company or coordinates |
 | `ka_saistiti` | Shows how two companies are connected through people on their boards and among their owners |
 | `limiti` | Shows what is left of today's limits |
 

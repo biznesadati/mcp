@@ -3,8 +3,25 @@
   "name": "lv.biznesadati/uznemumi",
   "title": "Biznesa Dati – Latvian companies",
   "description": "Latvian company data: owners, annual reports, taxes, courts, procurement; filter by figures.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "websiteUrl": "https://biznesadati.lv/mcp?lang=en",
-  "icons": [{ "src": "https://biznesadati.lv/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }],
-  "remotes": [{ "type": "streamable-http", "url": "https://biznesadati.lv/mcp" }]
+  "icons": [
+    {
+      "src": "https://biznesadati.lv/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://biznesadati.lv/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/biznesadati/mcp",
+    "source": "github"
+  }
 }
