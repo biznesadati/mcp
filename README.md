@@ -59,8 +59,8 @@ One call to a list tool returns up to 50 rows and counts as one search. Lists ac
 
 | Plan | Company cards a day | Searches and lists a day | Price |
 | --- | --- | --- | --- |
-| Free | 5 | 15 | €0 |
-| Pro | 150 | 200 | €7.99 a month |
+| Free | 10 | 30 | €0 |
+| Pro | 500 | 400 | €7.99 a month |
 | Custom | by agreement | by agreement | [contact us](https://biznesadati.lv/cenas) |
 
 Pro also includes alerts about changes at 100 companies. [Compare plans](https://biznesadati.lv/cenas)
